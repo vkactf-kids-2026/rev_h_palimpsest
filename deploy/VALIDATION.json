@@ -1,0 +1,48 @@
+{
+  "WINDOWS": {
+    "task": "rev_h_palimpsest",
+    "platform": "windows-x86_64",
+    "binary_sha256": "6ecece2544a8044ec25aec70475afc004aeab94708d2a6fdcc3914db01661193",
+    "asset_sha256": "c2f6df039a444cb101cb1a3e8d6bc764d6a874cc4ec17e8f2be42f07c3c59e29",
+    "public_files": {
+      "bookplate.txt": "8350db60f0e2df4fc7633438dd6550837abbff0820cc4168833cb0b007d577db",
+      "classroom.palm": "c2f6df039a444cb101cb1a3e8d6bc764d6a874cc4ec17e8f2be42f07c3c59e29",
+      "palimpsest": "3e49983da8f53e320de7b56b85c889a310f231f8c4ac136c129f7885fb3c8dbc",
+      "palimpsest.exe": "6ecece2544a8044ec25aec70475afc004aeab94708d2a6fdcc3914db01661193",
+      "README.md": "71dbee1ce6d32e78b19a932524769f7b13b08167f09b29d38be2f2cafa0ea7ba"
+    },
+    "passed": true,
+    "checks": [
+      "solver runs isolated from private files and recovers the exact flag",
+      "correct flag accepted through argv and stdin; help works",
+      "34 invalid inputs rejected, including the old flag and every one-character body mutation",
+      "missing, truncated and corrupted public assets handled without a crash",
+      "public handout has no private code, solution, or plaintext ASCII/UTF16 flag",
+      "2 alternate generated instances solved and accepted; generation deterministic",
+      "inverse solution re-executed through the complete forward VM; alternate banks/pages also solved"
+    ]
+  },
+  "LINUX": {
+    "task": "rev_h_palimpsest",
+    "platform": "linux-x86_64",
+    "binary_sha256": "3e49983da8f53e320de7b56b85c889a310f231f8c4ac136c129f7885fb3c8dbc",
+    "asset_sha256": "c2f6df039a444cb101cb1a3e8d6bc764d6a874cc4ec17e8f2be42f07c3c59e29",
+    "public_files": {
+      "README.md": "71dbee1ce6d32e78b19a932524769f7b13b08167f09b29d38be2f2cafa0ea7ba",
+      "bookplate.txt": "8350db60f0e2df4fc7633438dd6550837abbff0820cc4168833cb0b007d577db",
+      "classroom.palm": "c2f6df039a444cb101cb1a3e8d6bc764d6a874cc4ec17e8f2be42f07c3c59e29",
+      "palimpsest": "3e49983da8f53e320de7b56b85c889a310f231f8c4ac136c129f7885fb3c8dbc",
+      "palimpsest.exe": "6ecece2544a8044ec25aec70475afc004aeab94708d2a6fdcc3914db01661193"
+    },
+    "passed": true,
+    "checks": [
+      "solver runs isolated from private files and recovers the exact flag",
+      "correct flag accepted through argv and stdin; help works",
+      "34 invalid inputs rejected, including the old flag and every one-character body mutation",
+      "missing, truncated and corrupted public assets handled without a crash",
+      "public handout has no private code, solution, or plaintext ASCII/UTF16 flag",
+      "2 alternate generated instances solved and accepted; generation deterministic",
+      "inverse solution re-executed through the complete forward VM; alternate banks/pages also solved"
+    ]
+  }
+}

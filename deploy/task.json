@@ -1,0 +1,23 @@
+{
+  "id": "rev_h_palimpsest",
+  "name": "Палимпсест",
+  "category": "rev",
+  "difficulty": "hard",
+  "suggested_static_score": 450,
+  "flag": "vka{1nk_r3m3mb3r5_34ch_3d17_8c2}",
+  "flag_comparison": "exact, case sensitive",
+  "description_file": "../give/README.md",
+  "public_files": [
+    "README.md",
+    "palimpsest",
+    "palimpsest.exe",
+    "classroom.palm",
+    "bookplate.txt"
+  ],
+  "hints_in_order": [
+    "Сначала восстановите порядок страниц и декодер, затем семантику команд VM. Номер значка сам по себе не является операцией.",
+    "Выделите живые регистры и повторяющиеся раунды. Внутри раунда меняется только один живой регистр; остальные задают обратимое преобразование."
+  ],
+  "deployment": "offline attachment; no remote checker or daemon",
+  "note": "Organizer reference metadata, NOT a drop-in import format for a specific platform."
+}
